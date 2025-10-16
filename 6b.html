@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Output Methods</title>
+</head>
+<body>
+    <h1>JavaScript Output Examples</h1>
+
+    <p id="demo"></p>
+
+    <script>
+        // 1. Alert box
+        alert("This is an alert box!");
+
+        // 2. Console output
+        console.log("This is a console message");
+
+        // 3. Writing directly to HTML document
+        document.write("This text is written using document.write()<br>");
+
+        // 4. Changing HTML content using innerHTML
+        document.getElementById("demo").innerHTML = "Output using innerHTML";
+
+        // Type Conversion Example
+        let num = "123";
+        let converted = Number(num);  // convert string to number
+        console.log("Converted Number: ", converted + 10); // 133
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+
+<html>
+<head>
+  <title>Object Loops</title>
+</head>
+<body>
+  <script>
+    let student = {
+      name: "Tejaswi",
+      age: 19,
+      course: "B.Tech",
+      college: "Aditya University"
+    };
+
+    // for-in loop
+    document.write("Using for-in:<br>");
+    for (let key in student) {
+      document.write(key + ": " + student[key] + "<br>");
+    }
+
+    document.write("<br>");
+
+    // forEach loop
+    document.write("Using forEach:<br>");
+    Object.keys(student).forEach(function(key) {
+      document.write(key + ": " + student[key] + "<br>");
+    });
+
+    document.write("<br>");
+
+    // for-of loop
+    document.write("Using for-of:<br>");
+    for (let [key, value] of Object.entries(student)) {
+      document.write(key + ": " + value + "<br>");
+    }
+  </script>
+</body>
+</html>
